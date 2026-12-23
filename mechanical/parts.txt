@@ -1,0 +1,7 @@
+Armadura_sumo_tankman.SLDPRT
+Cuchilla_Tankman.SLDPRT
+Metal-gear-motor_47_1ecoder.SLDPRT
+pololu-modified-sprocket-12-teeth-1.snapshot.4/Track Wheel_D6xL5.4_Marco.SLDPRT
+Sumo_tankman.SLDPRT
+Sumo_tankman_assembled.SLDASM
+黒猫.SLDPRT
